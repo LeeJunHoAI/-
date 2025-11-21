@@ -1,0 +1,19 @@
+/* --- (기존 CSS 코드 유지) --- */
+
+/* Canvas 스타일 (마우스 반응형 파티클) */
+canvas#particles-canvas{
+    position:fixed;
+    inset:0;
+    z-index:1; 
+    display:block;
+    opacity: 0.6; /* CSS 배경이 보이도록 투명도 조절 */
+}
+
+/* 새로 추가된 Canvas 스타일 (드래그 소멸형 불빛) */
+canvas#lights-canvas {
+    position: fixed;
+    inset: 0;
+    z-index: 2; /* 기존 파티클 (z-index:1) 보다 위에 오도록 설정 */
+    display: block;
+    pointer-events: auto; /* 마우스 이벤트가 캔버스에 전달되도록 허용 */
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>  <canvas id="lights-canvas"></canvas>    <div class="background-scanlines"></div>
+    <div class="vignette"></div>
+
+    <div class="login-container">
+        <div class="login-card">
+            <h1 class="neon-text">CYBER LOGIN</h1>
+            <p class="subtitle">ENTER THE GRID</p>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="username">USER ID</label>
+                    <input type="text" id="username" name="username" placeholder="Enter Username" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">PASSWORD</label>
+                    <input type="password" id="password" name="password" placeholder="Enter Password" required>
+                </div>
+
+                <button type="submit" class="btn-login">LOGIN</button>
+                
+                <p class="hint">NO ACCOUNT? <a href="#">REGISTER NOW</a></p>
+            </form>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/interactive-lights.js"></script> </body>
+</html>
